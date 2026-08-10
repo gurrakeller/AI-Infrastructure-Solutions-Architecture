@@ -191,7 +191,7 @@ Independent AI Infrastructure Researcher — Stockholm, Sweden
   year = {2026},
   institution = {Independent AI Infrastructure Research},
   location = {Stockholm, Sweden},
-  url = {https://github.com/YOUR_GITHUB_USERNAME/AI-Infrastructure-Solutions-Architecture}
+  url = {https://github.com/gurrakeller/AI-Infrastructure-Solutions-Architecture}
 }
 
 
