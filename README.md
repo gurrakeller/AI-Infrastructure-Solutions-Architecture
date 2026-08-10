@@ -143,7 +143,7 @@ graph LR
 
 ---
 
-## ⚡ Chapter 3: Serving, Quantization, & Inference Efficiency
+## Chapter 3: Serving, Quantization, & Inference Efficiency
 
 ### 3.1 Precision Hierarchy
 * **FP16 / BF16 Baseline:** 16 bits/weight. Zero perplexity loss, but saturates memory bandwidth.
